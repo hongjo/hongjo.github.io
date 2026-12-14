@@ -181,7 +181,6 @@ function join(language) {
         <h2>${esc(data.international)}</h2>
         <p>${esc(data.international_intro)}</p>
         <ul>${data.international_criteria.map(criterion => `<li>${esc(criterion)}</li>`).join('')}</ul>
-        <article><h3>${esc(data.letter)}</h3><p>${esc(data.letter_text)}</p></article>
       </div>
     </div>
   </section>` + peopleValues(language);
