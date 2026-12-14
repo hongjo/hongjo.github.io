@@ -9,16 +9,16 @@
     "A curriculum vitae (CV)"
   ],
   "international": "International applicants",
-  "masters": "Master’s applicants",
-  "masters_text": "Applicants are encouraged to apply for the Global Korea Scholarship (GKS) first and to apply to the lab after securing GKS funding.",
-  "phd": "Ph.D. applicants",
-  "phd_text": "Ph.D. applicants are also encouraged to apply to the lab after being selected for GKS.",
-  "program": "Ph.D. applicants without GKS funding",
-  "program_text": "As of September 2026, a Yonsei University support program for international students is available for the next two years. Ph.D. applicants without GKS funding may therefore be considered based on their qualifications.",
+  "international_intro": "The lab considers international master’s and Ph.D. applicants on a limited basis. Applicants must meet at least one of the following criteria.",
+  "international_criteria": [
+    "A confirmed Global Korea Scholarship (GKS) award for study at Yonsei University",
+    "A publication in a leading peer-reviewed journal",
+    "An outstanding undergraduate academic record",
+    "Distinctive skills or experience relevant to the lab’s research"
+  ],
   "letter": "Recommendation letters for GKS applications",
-  "letter_text": "If a recommendation letter is needed during the application process, please email your CV, academic transcript, and personal statement.",
+  "letter_text": "Please ask a professor who has taught or supervised you.",
   "email": "Contact Professor Kim",
-  "date": "Information as of September 2026",
   "semester": "Fall 2026",
   "level": "Undergraduate",
   "courses": [

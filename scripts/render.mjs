@@ -167,7 +167,24 @@ function teaching(language) {
 }
 function join(language) {
   const data = read(language, 'admissions');
-  return pageHeading(language, 'join', data.subtitle, data.title) + `<section class="wrapper style1"><div class="inner admissions"><div class="application-panel"><p class="eyebrow">GRADUATE APPLICATIONS</p><h2>${esc(data.apply)}</h2><p>${esc(data.intro)}</p><ol>${data.docs.map(doc => `<li>${esc(doc)}</li>`).join('')}</ol>${button('mailto:hongjo@yonsei.ac.kr', data.email, true)}<p class="application-email">hongjo@yonsei.ac.kr</p></div><div class="international-panel"><h2>${esc(data.international)}</h2><article><h3>${esc(data.masters)}</h3><p>${esc(data.masters_text)}</p></article><article><h3>${esc(data.phd)}</h3><p>${esc(data.phd_text)}</p><div class="funding-note"><h4>${esc(data.program)}</h4><p>${esc(data.program_text)}</p></div></article><article><h3>${esc(data.letter)}</h3><p>${esc(data.letter_text)}</p></article><p class="policy-date">${esc(data.date)}</p></div></div></section>` + peopleValues(language);
+  return pageHeading(language, 'join', data.subtitle, data.title) + `<section class="wrapper style1">
+    <div class="inner admissions">
+      <div class="application-panel">
+        <p class="eyebrow">GRADUATE APPLICATIONS</p>
+        <h2>${esc(data.apply)}</h2>
+        <p>${esc(data.intro)}</p>
+        <ol>${data.docs.map(doc => `<li>${esc(doc)}</li>`).join('')}</ol>
+        ${button('mailto:hongjo@yonsei.ac.kr', data.email, true)}
+        <p class="application-email">hongjo@yonsei.ac.kr</p>
+      </div>
+      <div class="international-panel">
+        <h2>${esc(data.international)}</h2>
+        <p>${esc(data.international_intro)}</p>
+        <ul>${data.international_criteria.map(criterion => `<li>${esc(criterion)}</li>`).join('')}</ul>
+        <article><h3>${esc(data.letter)}</h3><p>${esc(data.letter_text)}</p></article>
+      </div>
+    </div>
+  </section>` + peopleValues(language);
 }
 
 function tableOfContents(entries) {

@@ -81,9 +81,9 @@ for (const language of ['en', 'ko']) {
   if (!/<img[^>]+loading="eager"[^>]*fetchpriority="high"|<img[^>]+fetchpriority="high"[^>]*loading="eager"/.test(main)) errors.push(`${language}: hero should load eagerly`);
   const admissions = read(language, 'admissions');
   const join = htmlByPath.get(prefix + 'join/index.html') || '';
-  for (const key of ['masters_text', 'phd_text', 'program_text', 'letter_text', 'date']) {
-    const value = admissions[key].replace(/[&<>"']/g, char => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[char]));
-    if (!join.includes(value)) errors.push(`${language}: missing admissions text ${key}`);
+  for (const text of [admissions.international_intro, ...admissions.international_criteria, admissions.letter_text]) {
+    const escaped = text.replace(/[&<>"']/g, char => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[char]));
+    if (!join.includes(escaped)) errors.push(`${language}: missing admissions text ${text}`);
   }
 }
 if (pages.length !== requiredRoutes.length || info.routes !== requiredRoutes.length) errors.push(`Expected ${requiredRoutes.length} pages; found ${pages.length}`);

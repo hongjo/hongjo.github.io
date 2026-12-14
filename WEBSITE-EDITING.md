@@ -20,7 +20,7 @@
 - 페이지 내용 렌더링: `scripts/render.mjs`, 공통 HTML: `templates/page.html`
 - 빌드·경로·반응형 이미지: `scripts/build.mjs`, `scripts/config.mjs`, `scripts/images.mjs`
 
-미공개 논문 파일은 별도로 추가하지 않았습니다. 모집 안내의 2년 지원 프로그램은 2026년 9월 기준으로 명시했습니다. 변동 시 해당 안내를 갱신해 주세요.
+미공개 논문 파일은 별도로 추가하지 않았습니다.
 
 ## 로컬 확인 및 배포
 
