@@ -23,6 +23,14 @@
   "categories": [
     {
       "title": "풀타임 연구원",
+      "hiddenMembers": [
+        {
+          "name": "임수현",
+          "role": "학석사통합과정",
+          "photo": "img/member/student/임수현.jpg",
+          "interests": "안녕하세요? 저는 임수현입니다."
+        }
+      ],
       "members": [
         {
           "name": "김석환",
@@ -78,12 +86,6 @@
           "role": "석사과정",
           "photo": "img/member/student/dayeon-kang.webp",
           "interests": "연세대학교 건설환경공학과\n\n- AI 기반 하천 수위 및 유량 예측\n- 로보틱스에 관심"
-        },
-        {
-          "name": "임수현",
-          "role": "학석사통합과정",
-          "photo": "img/member/student/임수현.jpg",
-          "interests": "안녕하세요? 저는 임수현입니다."
         },
         {
           "name": "김다인",
@@ -151,13 +153,15 @@
     },
     {
       "title": "인턴",
-      "members": [
+      "hiddenMembers": [
         {
           "name": "정원영",
           "role": "학부연구생",
           "photo": "img/member/student/정원영.jpg",
           "interests": "인턴 연구원 \n안녕하세요, 학부연구생 정원영입니다"
-        },
+        }
+      ],
+      "members": [
         {
           "name": "유지민",
           "role": "학부연구생",

@@ -48,6 +48,14 @@
   "categories": [
     {
       "title": "Graduate Students",
+      "hiddenMembers": [
+        {
+          "name": "Soohyun Lim",
+          "role": "Integrated B.S./M.S. student",
+          "photo": "img/member/student/임수현.jpg",
+          "interests": "Hello, I am Soohyun Lim."
+        }
+      ],
       "members": [
         {
           "name": "Seokhwan Kim",
@@ -103,12 +111,6 @@
           "role": "Master’s student",
           "photo": "img/member/student/dayeon-kang.webp",
           "interests": "Department of Civil and Environmental Engineering, Yonsei University\n\n- AI-based river water level and streamflow forecasting\n- Interested in robotics"
-        },
-        {
-          "name": "Soohyun Lim",
-          "role": "Integrated B.S./M.S. student",
-          "photo": "img/member/student/임수현.jpg",
-          "interests": "Hello, I am Soohyun Lim."
         },
         {
           "name": "Dain Kim",
@@ -176,13 +178,15 @@
     },
     {
       "title": "Undergraduate Interns",
-      "members": [
+      "hiddenMembers": [
         {
           "name": "Wonyoung Jung",
           "role": "Undergraduate researcher",
           "photo": "img/member/student/정원영.jpg",
           "interests": "Undergraduate researcher"
-        },
+        }
+      ],
+      "members": [
         {
           "name": "Jimin Yu",
           "role": "Undergraduate researcher",
