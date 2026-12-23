@@ -25,7 +25,11 @@ for (const [language, name, greeting] of [
   test(`${language}: compact people directory and complete Jimin Yu profile`, async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 1000 });
     await page.goto(pathFor(language, 'members'));
-    await expect(page.locator('[data-member]')).toHaveCount(36);
+    const { categories } = JSON.parse(fs.readFileSync(`data/${language}/members.json`, 'utf8'));
+    await expect(page.locator('[data-member]')).toHaveCount(categories.flatMap(group => group.members).length);
+    for (const profile of categories.flatMap(group => group.hiddenMembers ?? [])) {
+      await expect(page.locator('[data-member]').getByRole('heading', { name: profile.name, exact: true, includeHidden: true })).toHaveCount(0);
+    }
     const cards = page.locator('#category-0 [data-member]');
     const boxes = await cards.evaluateAll(items => items.map(item => {
       const { x, y, width, height } = item.getBoundingClientRect();
