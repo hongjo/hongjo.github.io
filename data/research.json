@@ -1,21 +1,38 @@
 [
   {
-    "slug": "dsdl-tiny-object-detection",
-    "match": "Tiny object detection",
-    "image": "img/blog/260330_Seokhwan/graphical_abstract.jpg",
-    "code": "https://github.com/yyksh97/DSDL",
+    "slug": "ramasc-ai-structural-calculation",
+    "match": "RAMASC:",
+    "image": "img/blog/260914_RAMASC/overview.webp",
+    "topic": "agents",
+    "ko": {
+      "title": "RAMASC로 구조계산 검토하기",
+      "problem": "설계 기준을 찾은 AI가 수치 계산도 정확히 할 수 있을까요?",
+      "idea": "슬래브 사례 1의 연속 50문항에서 RAG 단독 정답률은 40%, 코드 실행과 에이전트 검토를 결합한 RAMASC는 96%였습니다.",
+      "use": "설계 기준과 계산 과정을 따라가며 구조설계 결과를 검토합니다."
+    },
+    "en": {
+      "title": "Checking structural calculations with RAMASC",
+      "problem": "Can an AI that finds a design rule also apply it correctly?",
+      "idea": "On 50 sequential questions in slab Case 1, accuracy was 40% with RAG alone and 96% with RAMASC using code execution and agent review.",
+      "use": "Trace design checks from the governing provision to each calculation."
+    }
+  },
+  {
+    "slug": "frequency-aware-crack-segmentation",
+    "match": "Frequency-aware crack segmentation",
+    "image": "img/blog/251222_Siheon/Fig2.png",
     "topic": "vision",
     "en": {
-      "title": "Seeing the smallest safety equipment",
-      "problem": "Tiny hooks and straps are easily missed in construction surveillance images.",
-      "idea": "DSDL improves training assignments and bounding-box regression for tiny objects.",
-      "use": "More reliable recognition of small PPE in construction safety monitoring."
+      "title": "Keeping thin cracks connected",
+      "problem": "Thin cracks are easily lost or disconnected in segmentation predictions.",
+      "idea": "FACS-Net and crack topology loss address frequency information and crack connectivity.",
+      "use": "More informative crack maps for infrastructure condition assessment."
     },
     "ko": {
-      "title": "작은 안전장비까지 인식하는 AI",
-      "problem": "건설 현장 영상에서 안전고리와 스트랩처럼 작은 장비는 탐지가 어렵습니다.",
-      "idea": "DSDL은 초소형 객체의 학습 표본 할당과 경계상자 회귀 방식을 개선합니다.",
-      "use": "현장 안전 모니터링에서 작은 개인보호구를 더 안정적으로 인식합니다."
+      "title": "얇은 균열의 연결성을 보존하다",
+      "problem": "균열 분할 과정에서 얇은 균열이 누락되거나 끊어지는 문제가 발생합니다.",
+      "idea": "FACS-Net과 균열 위상 손실로 주파수 정보와 균열의 연결성을 고려합니다.",
+      "use": "인프라 상태 평가에 필요한 균열 정보를 더 충실하게 제공합니다."
     }
   },
   {
@@ -37,21 +54,22 @@
     }
   },
   {
-    "slug": "frequency-aware-crack-segmentation",
-    "match": "Frequency-aware crack segmentation",
-    "image": "img/blog/251222_Siheon/Fig2.png",
+    "slug": "dsdl-tiny-object-detection",
+    "match": "Tiny object detection",
+    "image": "img/blog/260330_Seokhwan/graphical_abstract.jpg",
+    "code": "https://github.com/yyksh97/DSDL",
     "topic": "vision",
     "en": {
-      "title": "Keeping thin cracks connected",
-      "problem": "Thin cracks are easily lost or disconnected in segmentation predictions.",
-      "idea": "FACS-Net and crack topology loss address frequency information and crack connectivity.",
-      "use": "More informative crack maps for infrastructure condition assessment."
+      "title": "Seeing the smallest safety equipment",
+      "problem": "Tiny hooks and straps are easily missed in construction surveillance images.",
+      "idea": "DSDL improves training assignments and bounding-box regression for tiny objects.",
+      "use": "More reliable recognition of small PPE in construction safety monitoring."
     },
     "ko": {
-      "title": "얇은 균열의 연결성을 보존하다",
-      "problem": "균열 분할 과정에서 얇은 균열이 누락되거나 끊어지는 문제가 발생합니다.",
-      "idea": "FACS-Net과 균열 위상 손실로 주파수 정보와 균열의 연결성을 고려합니다.",
-      "use": "인프라 상태 평가에 필요한 균열 정보를 더 충실하게 제공합니다."
+      "title": "작은 안전장비까지 인식하는 AI",
+      "problem": "건설 현장 영상에서 안전고리와 스트랩처럼 작은 장비는 탐지가 어렵습니다.",
+      "idea": "DSDL은 초소형 객체의 학습 표본 할당과 경계상자 회귀 방식을 개선합니다.",
+      "use": "현장 안전 모니터링에서 작은 개인보호구를 더 안정적으로 인식합니다."
     }
   },
   {

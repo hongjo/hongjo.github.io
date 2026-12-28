@@ -182,7 +182,7 @@
     dialog.querySelector('a').href = source; dialog.querySelector('.image-caption').textContent = image.alt;
     dialog.showModal(); document.documentElement.classList.add('dialog-open');
   };
-  document.querySelectorAll('.post-body img:not(.author-photo),.album-grid img').forEach(image => {
+  document.querySelectorAll('.post-body img:not(.author-photo),.album-grid img,.study-zoom img').forEach(image => {
     const anchor = image.closest('a');
     if (anchor) {
       anchor.addEventListener('click', event => {

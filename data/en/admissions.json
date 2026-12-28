@@ -22,5 +22,35 @@
   "courses": [
     "Artificial Intelligence for Civil and Environmental Engineering",
     "Engineering Information Processing"
+  ],
+  "funding_title": "Graduate student funding",
+  "funding": "The Smart Infrastructure Lab guarantees tuition coverage and a living stipend for its graduate students.",
+  "training": [
+    [
+      "Developing a research question",
+      "Start with a problem from a construction site or an infrastructure system. Our writing guides show how to read prior work, formulate a hypothesis and design a comparative experiment."
+    ],
+    [
+      "Computing and data",
+      "Students use GPU servers to train and evaluate vision and language models. Depending on the project, they work with site images, 3D geometry, sensor readings or design documents."
+    ],
+    [
+      "International exchange",
+      "Workshops and research visits bring different approaches to the same engineering question. Explore our UK workshops and papers co-authored with visiting researchers."
+    ]
+  ],
+  "faq": [
+    [
+      "What should I study before joining?",
+      "We recommend Python, linear algebra, probability and the basics of machine learning. Try training a small model in PyTorch and summarizing the research question and evidence in an English-language paper. These are suggestions for preparation."
+    ],
+    [
+      "What should I discuss in my statement?",
+      "Choose a paper or project that interests you. Describe a question you would like to investigate, how your experience connects to it and your intended degree and start term."
+    ],
+    [
+      "How does funding work?",
+      "The lab guarantees tuition coverage and a living stipend. Please contact Professor Kim for amounts and payment schedules."
+    ]
   ]
 }

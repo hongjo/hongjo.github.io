@@ -14,6 +14,8 @@
       "volume": "42(6)",
       "pages": "04026049",
       "status": "Published",
+      "topics": ["safety"],
+      "keywords": ["ECOSTAT", "경제성"],
       "doi": "10.1061/JMENEA.MEENG-7613",
       "url": "https://doi.org/10.1061/JMENEA.MEENG-7613"
     },
@@ -32,6 +34,8 @@
       "volume": "74",
       "pages": "104698",
       "status": "Published",
+      "topics": ["agents"],
+      "keywords": ["구조계산", "구조설계", "LLM", "large language model"],
       "doi": "10.1016/j.aei.2026.104698",
       "url": "https://doi.org/10.1016/j.aei.2026.104698"
     },
@@ -83,6 +87,8 @@
       "volume": 187,
       "pages": "106929",
       "status": "Published",
+      "topics": ["vision", "safety"],
+      "keywords": ["안전장비", "객체 탐지"],
       "doi": "10.1016/j.autcon.2026.106929",
       "url": "https://doi.org/10.1016/j.autcon.2026.106929"
     },
@@ -118,6 +124,8 @@
       "volume": 182,
       "pages": "106749",
       "status": "Published",
+      "topics": ["agents"],
+      "keywords": ["RAGO-CONSTRUCT", "문서 검색", "MRL"],
       "doi": "10.1016/j.autcon.2025.106749",
       "url": "https://doi.org/10.1016/j.autcon.2025.106749"
     },
@@ -133,6 +141,8 @@
       "volume": 182,
       "pages": "106719",
       "status": "Published",
+      "topics": ["vision"],
+      "keywords": ["FACS-Net", "CT-loss", "미세균열"],
       "doi": "10.1016/j.autcon.2025.106719",
       "url": "https://doi.org/10.1016/j.autcon.2025.106719"
     },
@@ -151,6 +161,8 @@
       "volume": 180,
       "pages": "106510",
       "status": "Published",
+      "topics": ["vision", "agents", "safety"],
+      "keywords": ["LVLM", "멀티모달", "안전 평가"],
       "doi": "10.1016/j.autcon.2025.106510",
       "url": "https://doi.org/10.1016/j.autcon.2025.106510"
     },
@@ -185,6 +197,8 @@
       "volume": 30,
       "pages": "603-630",
       "status": "Published",
+      "topics": ["sensing"],
+      "keywords": ["교량", "지식 그래프"],
       "doi": "10.36680/j.itcon.2025.025",
       "url": "https://doi.org/10.36680/j.itcon.2025.025"
     },

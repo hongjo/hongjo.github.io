@@ -10,7 +10,7 @@ const read = (language, name) => JSON.parse(fs.readFileSync(`data/${language}/${
 const pathFor = (language, route = '') => base + '/' + (language === 'ko' ? 'ko/' : '') + (route ? route + '/' : '');
 const publications = read('ko', 'publications');
 const allRecords = Object.entries(publications).flatMap(([type, records]) => records.map(record => ({ ...record, type })));
-const primary = ['', 'members', 'publications', 'projects', 'teaching', 'blog', 'album', 'join', 'about', 'news', 'faculty'];
+const primary = ['', 'members', 'publications', 'projects', 'teaching', 'blog', 'album', 'join', 'about', 'news', 'faculty', 'collaboration', 'open-science', 'research/vision', 'research/agents', 'research/physics', 'research/sensing'];
 const normalize = value => value.replace(/\s+/g, ' ').trim();
 
 test('year, type, text, reset, deep links and history work together', async ({ page }) => {
@@ -52,7 +52,7 @@ test('all four record types and topic filtering preserve the original records', 
   }
   await page.getByRole('button', { name: 'Reset', exact: true }).click();
   await page.getByLabel('Research topic', { exact: true }).selectOption('vision');
-  const expectedVision = allRecords.filter(record => /vision|image|crack|detection|segmentation|visual/i.test(record.title));
+  const expectedVision = allRecords.filter(record => record.topics ? record.topics.includes('vision') : /vision|image|crack|detection|segmentation|visual|영상|분할|탐지/i.test(record.title));
   await expect(page.locator('[data-publication]:visible')).toHaveCount(expectedVision.length);
   await page.getByRole('searchbox', { name: 'Search publications', exact: true }).fill('ＣＲＡＣＫ');
   await expect(page.locator('[data-publication]:visible')).toHaveCount(expectedVision.filter(record => /crack/i.test(record.title + ' ' + (record.authors || []).join(' '))).length);
@@ -248,5 +248,37 @@ for (const language of ['en', 'ko']) {
     const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'best-practice']).analyze();
     expect(results.violations.map(item => ({ id: item.id, nodes: item.nodes.map(node => node.target) }))).toEqual([]);
     await expect(page.locator('.table-scroll').first()).toHaveAttribute('tabindex', '0');
+  });
+}
+
+for (const language of ['en','ko']) {
+  test(language + ': graduate support, research links and bilingual discovery', async ({page}) => {
+    await page.goto(pathFor(language,'join'));
+    await expect(page.locator('.funding-note')).toContainText(read(language,'admissions').funding);
+    await page.goto(pathFor(language));
+    await expect(page.locator('.area-link')).toHaveCount(4);
+    await expect(page.locator('[data-study]').first()).toContainText('RAMASC');
+    await page.locator('.study-zoom').first().click();
+    await expect(page.getByRole('dialog')).toBeVisible();
+    await page.keyboard.press('Escape');
+    await page.locator('.area-link').first().click();
+    await expect(page).toHaveURL(/research\/vision\/$/);
+    await page.goto(pathFor(language,'publications'));
+    const results = page.locator('[data-publication]:visible');
+    const search = page.locator('#pub-search');
+    await search.fill('균열');
+    const cracks = await results.allTextContents();
+    expect(cracks.length).toBeGreaterThan(0);
+    await search.fill('crack');
+    expect(await results.allTextContents()).toEqual(cracks);
+    for (const query of ['LLM','RAG','agent','에이전트']) {
+      await search.fill(query);
+      await expect(results.filter({hasText:'RAMASC'})).toHaveCount(1);
+    }
+    await page.goto(pathFor(language,'news'));
+    const album = page.locator('[data-news] a[href*="album/#album-"]').first();
+    const target = (await album.getAttribute('href')).split('#')[1];
+    await album.click();
+    await expect(page.locator('#'+target)).toBeVisible();
   });
 }

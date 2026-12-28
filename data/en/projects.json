@@ -1,6 +1,11 @@
 {
   "projects": [
     {
+      "id": "slope",
+      "area": "agents",
+      "focus": "We study how a conversational agent can connect slope inspection records to maintenance guidance and show engineers the evidence behind each answer.",
+      "status": "ongoing",
+      "newsDate": "2026-10",
       "title": "Development of a Conversational AI-Agent System Specialized in Slope Maintenance",
       "period": "2026 ~ 2028",
       "funding": "Korea Expressway Corporation Research Institute",
@@ -9,24 +14,38 @@
       "results": []
     },
     {
+      "id": "safety-documents",
+      "area": "agents",
+      "focus": "We investigate how to turn hazards identified in site footage into safety documentation and multilingual training materials.",
       "title": "CCTV-Based Hazard Recognition and Automatic Generation of Safety Documents and Multilingual Training Content Using Multimodal LLMs",
       "period": "2026",
       "funding": "Korea Technology and Information Promotion Agency for SMEs (TIPA)",
       "description": "Commissioned research · Startup Growth Technology Development Program (Saeim)"
     },
     {
+      "id": "track-design",
+      "area": "agents",
+      "focus": "This study examined how multiple agents could share the tasks of finding design provisions, calculating values and checking track design results.",
+      "status": "completed",
       "title": "AI Agent-Based Track Structure Design Calculations and Multi-Agent Logic",
       "period": "2026",
       "funding": "Korea Railroad Research Institute",
       "description": "Lead research institution"
     },
     {
+      "id": "quality",
+      "area": "vision",
+      "focus": "We examine what information to collect during housing construction and how to use it in quality and safety inspections.",
       "title": "Autonomous Quality and Safety Management Systems",
       "period": "2025 ~ 2026",
       "funding": "Korea Land & Housing Corporation (LH)",
       "description": "Collaborating research institution"
     },
     {
+      "id": "underwater",
+      "area": "sensing",
+      "focus": "We study how to improve image clarity above and below water and reconstruct the shape of a structure from multiple viewpoints.",
+      "status": "ongoing",
       "title": "Enhancement Technologies for Underwater and Terrestrial Image Clarification and 3D Modeling",
       "period": "2025 ~ 2029",
       "funding": "Korea Water Resources Corporation (K-water)",
@@ -35,6 +54,10 @@
       "results": []
     },
     {
+      "id": "levee",
+      "area": "physics",
+      "focus": "We combine sparse sensor readings with the physics of seepage to estimate pore water pressure across a levee and look for early signs of failure.",
+      "status": "ongoing",
       "title": "Autonomous Evolutionary AI-Based Smart Sensing Platform for Early Detection and Proactive Response to Levee Failures",
       "period": "2024 ~ 2028",
       "funding": "National Research Foundation of Korea",
@@ -43,6 +66,10 @@
       "results": []
     },
     {
+      "id": "temporary-structures",
+      "area": "vision",
+      "focus": "We studied how site images can help assess worker safety during the assembly and dismantling of temporary structures.",
+      "status": "completed",
       "title": "Vision-Based Safety Securing Technology for Temporary Structure Installation and Dismantlement",
       "period": "2020 ~ 2025",
       "funding": "The Korea Agency for Infrastructure Technology and Advancement",
@@ -51,6 +78,10 @@
       "results": []
     },
     {
+      "id": "road-network",
+      "area": "vision",
+      "focus": "We investigated how road imagery collected through participatory sensing can inform pavement assessment and road network maintenance.",
+      "status": "completed",
       "title": "Participatory Sensing Technology for Data-Driven Road Network Management Decision-Support System",
       "period": "2021 ~ 2024",
       "funding": "Yonsei University",
@@ -59,6 +90,10 @@
       "results": []
     },
     {
+      "id": "cctv",
+      "area": "vision",
+      "focus": "We studied how to detect workers and equipment in construction CCTV footage and interpret their interactions.",
+      "status": "completed",
       "title": "Development of Intelligent CCTV-AI-Based Construction Site Video Analysis Technology",
       "period": "2021 ~ 2022; 2022 ~ 2024",
       "funding": "Kumho Engineering & Construction",

@@ -64,7 +64,7 @@ const read = (language, name) => JSON.parse(fs.readFileSync(`data/${language}/${
 const requiredRoutes = [];
 for (const language of ['en', 'ko']) {
   const prefix = language === 'ko' ? 'ko/' : '';
-  for (const route of ['', 'about', 'news', 'faculty', 'members', 'publications', 'projects', 'teaching', 'blog', 'album', 'join']) requiredRoutes.push(prefix + (route ? route + '/' : '') + 'index.html');
+  for (const route of ['', 'about', 'news', 'faculty', 'collaboration', 'open-science', 'research/vision', 'research/physics', 'research/sensing', 'research/agents', 'members', 'publications', 'projects', 'teaching', 'blog', 'album', 'join']) requiredRoutes.push(prefix + (route ? route + '/' : '') + 'index.html');
   for (const post of read(language, 'blog').posts) requiredRoutes.push(prefix + 'blog/' + post.slug + '/index.html');
   const pub = htmlByPath.get(prefix + 'publications/index.html') || '';
   const expectedPublications = Object.values(read('ko', 'publications')).reduce((sum, records) => sum + records.length, 0);
@@ -81,7 +81,7 @@ for (const language of ['en', 'ko']) {
   if (!/<img[^>]+loading="eager"[^>]*fetchpriority="high"|<img[^>]+fetchpriority="high"[^>]*loading="eager"/.test(main)) errors.push(`${language}: hero should load eagerly`);
   const admissions = read(language, 'admissions');
   const join = htmlByPath.get(prefix + 'join/index.html') || '';
-  for (const text of [admissions.international_intro, ...admissions.international_criteria]) {
+  for (const text of [admissions.funding, admissions.international_intro, ...admissions.international_criteria]) {
     const escaped = text.replace(/[&<>"']/g, char => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[char]));
     if (!join.includes(escaped)) errors.push(`${language}: missing admissions text ${text}`);
   }

@@ -1,7 +1,7 @@
 {
   "professor": {
     "title": "교수",
-    "name": "Ph.D. 김홍조",
+    "name": "김홍조 교수",
     "photo": "img/member/professor/arizona_hj_reszied1.jpg",
     "email": "hongjo@yonsei.ac.kr",
     "description": [
@@ -34,13 +34,13 @@
       "members": [
         {
           "name": "김석환",
-          "role": "석박통합과정",
+          "role": "석박사통합과정",
           "photo": "img/member/student/김석환.jpg",
           "interests": "연세대학교 건설환경공학"
         },
         {
           "name": "최기창",
-          "role": "석박통합 과정",
+          "role": "석박사통합과정",
           "photo": "img/member/student/최기창.jpg",
           "interests": "- 건설산업 Retrieval Augmented Generation (RAG) 적용. \n - AI 기술을 통한 제방 붕괴 조기 감지 알람 시스템",
           "details": [
@@ -49,7 +49,7 @@
         },
         {
           "name": "현승주",
-          "role": "석사 과정 (해군위탁교육)",
+          "role": "석사과정 (해군위탁교육)",
           "photo": "img/member/student/현승주.jpg",
           "interests": ""
         },
@@ -64,7 +64,7 @@
         },
         {
           "name": "주시헌",
-          "role": "석박통합과정",
+          "role": "석박사통합과정",
           "photo": "img/member/student/siheon-joo.jpg",
           "interests": "**[연구 분야]** \n- **Computer Vision**\n- **Pattern Recognition** ",
           "details": [
@@ -74,7 +74,7 @@
         },
         {
           "name": "박두용",
-          "role": "석박통합과정",
+          "role": "석박사통합과정",
           "photo": "img/member/student/박두용.jpg",
           "interests": "Computer Vision",
           "details": [

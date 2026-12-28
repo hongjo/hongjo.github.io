@@ -1,6 +1,7 @@
 {
   "albums": [
     {
+      "date": "2026-11-23",
       "title": "What's Next for Me in the AI Era? — Guest Lecture by Toss TPM",
       "description": "November 23, 2026 · Guest lecture by a Technical Program Manager at Toss: Working with AI, building your own products, and exploring new career paths.",
       "images": [
@@ -12,6 +13,7 @@
       ]
     },
     {
+      "date": "2026-11-13",
       "title": "5th KSARC Annual Conference (2026)",
       "description": "November 13, 2026 · Lab members attended the 5th KSARC Annual Conference at ST Center. The conference focused on how physical AI is reshaping the future of construction.",
       "images": [
@@ -28,6 +30,7 @@
       ]
     },
     {
+      "date": "2026-11-04",
       "title": "2026 KICEM Annual Conference",
       "description": "November 4–6, 2026 · Smart Infrastructure Lab members attended the KICEM Annual Conference at The Ocean Resort in Yeosu.",
       "images": [
@@ -39,6 +42,7 @@
       ]
     },
     {
+      "date": "2026-10-21",
       "title": "KSCE 2026 Convention",
       "description": "October 21–23, 2026 · Lab members at the KSCE 2026 Convention",
       "images": [

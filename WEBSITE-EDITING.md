@@ -50,3 +50,12 @@ Go Live(5500 포트)에서 프로젝트 루트의 `index.html`을 열면 최신 
 행정 담당을 제외한 모든 구성원은 연구 및 상세 소개, Publications, Patents 항목을 갖습니다. 논문·특허는 `data/ko/publications.json`의 저자·발명자 이름을 기준으로 자동 연결되므로 실적을 각 구성원에게 중복 입력할 필요가 없습니다. 실적이 등록되지 않은 경우에는 홈페이지에 등록된 항목이 없다는 안내가 표시됩니다.
 
 국·영문 이름과 확인된 영문 철자 변형은 `data/member-author-aliases.json`에서 관리합니다. 이니셜이나 유사한 이름만으로 연결하지 말고, 동일 인물임을 확인한 이름만 추가하세요. `data/en/members.json`과 `data/ko/members.json`의 `details`는 경력·연구 소개이며, 연구실 전체 목록에 없는 개인 논문·학회 발표는 `additionalPublications` 배열에 기록할 수 있습니다. 특허의 출원·등록 구분과 번호는 Publications 원본의 값을 따릅니다.
+
+## 연구 분야와 소식 관리
+
+- 연구 분야는 `data/areas.json`과 `data/presentation.json`의 순서를 맞춥니다. 분야별 논문은 DOI 또는 제목의 시작 문구로 선택하며, 대표 논문은 `data/research.json` 순서대로 표시합니다.
+- 최근 과제에는 한영 데이터에 같은 고유한 `id`와 분야 `area`(vision, sensing, physics, agents)를 기록하고 언어별 `focus`에 연구 목적을 씁니다. 수행 상태를 확인한 경우 `status`에 ongoing 또는 completed를 넣습니다.
+- 앨범에는 `date`를, 과제와 구성원에는 공개할 때만 `newsDate`를 지정합니다. 논문은 저널 목록의 `published_date` 또는 `newsDate`로 소식을 만듭니다. 날짜는 YYYY-MM-DD 또는 YYYY-MM입니다. 한영 공통 논문 데이터 외에는 두 언어에 모두 입력합니다. 빌드할 때 기존 수동 소식과 날짜순으로 합치며 홈에는 최근 세 건을 표시합니다. 자동 노출을 끄려면 해당 항목에 `"news": false`를 지정합니다. 같은 소식을 수동으로 중복 입력하지 마세요.
+- 블로그의 `category`는 research, guide, news, technology, perspectives 중 선택합니다. 연구와 논문 시리즈는 guide로 분류하며, 2026년 9월 이후 교육 시리즈를 제외한 글은 날짜에 따라 소식에 반영합니다.
+- 연구실적의 `topics` 배열은 자동 분류에 우선합니다. 분야 네 종류와 safety를 쓸 수 있습니다. 약어와 국문 검색어는 `keywords` 배열로 추가합니다.
+- 모집 지원 문구와 자주 묻는 질문은 각 언어 `admissions.json`에서 관리합니다. 국제공동연구와 공개 자료는 `scripts/render.mjs`의 collaboration 및 openScience 함수에서 관리합니다.

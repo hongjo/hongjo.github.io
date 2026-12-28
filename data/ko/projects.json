@@ -2,6 +2,11 @@
 {
   "projects": [
     {
+      "id": "slope",
+      "area": "agents",
+      "focus": "비탈면 점검 기록과 유지관리 지침을 함께 검색해, 담당자가 답변의 근거를 원문에서 확인할 수 있는 대화형 AI 에이전트를 연구합니다.",
+      "status": "ongoing",
+      "newsDate": "2026-10",
       "title": "비탈면 유지관리 특화 대화형 AI-Agent 시스템 개발",
       "period": "2026 ~ 2028",
       "funding": "한국도로공사 도로교통연구원",
@@ -10,6 +15,9 @@
       "results": []
     },
     {
+      "id": "safety-documents",
+      "area": "agents",
+      "focus": "현장 CCTV에서 포착한 위험요인을 안전보건문서와 다국어 교육자료에 어떻게 반영할 수 있는지 연구합니다.",
       "title": "CCTV 영상·이미지 데이터 기반 위험요인 인식과 멀티모달 LLM을 활용한 ‘산업안전보건문서’ 및 ‘다국어 교육콘텐츠’ 자동생성 기술 개발",
       "period": "2026",
       "funding": "중소기업기술정보진흥원",
@@ -18,6 +26,10 @@
       "results": []
     },
     {
+      "id": "track-design",
+      "area": "agents",
+      "focus": "궤도 구조설계에서 기준 검색, 수치 계산, 결과 검토의 역할을 여러 AI 에이전트에 나누는 방법을 연구했습니다.",
+      "status": "completed",
       "title": "AI 에이전트 기반 궤도 구조설계 계산 및 다중에이전트 로직 구축 기초연구",
       "period": "2026",
       "funding": "한국철도기술연구원",
@@ -26,6 +38,9 @@
       "results": []
     },
     {
+      "id": "quality",
+      "area": "vision",
+      "focus": "주택 건설 현장의 품질과 안전을 관리하는 과정에서 어떤 정보를 수집하고 점검에 활용할지 연구합니다.",
       "title": "자율적 품질·안전관리체계 구축을 위한 연구용역",
       "period": "2025 ~ 2026",
       "funding": "한국토지주택공사",
@@ -34,6 +49,10 @@
       "results": []
     },
     {
+      "id": "underwater",
+      "area": "sensing",
+      "focus": "수중과 육상에서 촬영한 영상의 선명도를 높이고 여러 시점의 사진에서 구조물의 3차원 형상을 복원하는 방법을 연구합니다.",
+      "status": "ongoing",
       "title": "수중/육상 영상 선명화 및 3D 모델링 고도화 기술",
       "period": "2025 ~ 2029",
       "funding": "한국수자원공사",
@@ -42,14 +61,22 @@
       "results": []
     },
     {
+      "id": "levee",
+      "area": "physics",
+      "focus": "제방 내부의 제한된 계측값과 물의 흐름을 설명하는 물리 법칙을 결합해 간극수압 분포를 추정하고 붕괴 위험의 징후를 찾습니다.",
+      "status": "ongoing",
       "title": "자율 진화형 인공지능 기반 제방 붕괴 조기 감지 및 선제적 대응 스마트 센싱 플랫폼 개발",
       "period": "2024 ~ 2028",
       "funding": "한국연구재단",
-      "description": "주관연구기관, 2024 STEAM 연구사업(미래유망파이오니어(전략형)",
+      "description": "주관연구기관, 2024 STEAM 연구사업(미래유망파이오니어(전략형))",
       "image": "",
       "results": []
     },
     {
+      "id": "temporary-structures",
+      "area": "vision",
+      "focus": "가설구조물의 설치와 해체 단계에서 작업자의 안전 상태를 영상으로 파악하는 방법을 연구했습니다.",
+      "status": "completed",
       "title": "영상 기반 임시 구조물 설치 해체 단계 안전 확보 기술",
       "period": "2020 ~ 2025",
       "funding": "국토교통과학기술진흥원",
@@ -58,6 +85,10 @@
       "results": []
     },
     {
+      "id": "road-network",
+      "area": "vision",
+      "focus": "참여형 센싱으로 수집한 도로 영상에서 포장 상태를 파악하고 도로망 관리에 활용하는 방법을 연구했습니다.",
+      "status": "completed",
       "title": "데이터 기반 도로망 관리 의사결정지원 시스템을 위한 참여형 센싱 기술",
       "period": "2021 ~ 2024",
       "funding": "연세대학교",
@@ -66,6 +97,10 @@
       "results": []
     },
     {
+      "id": "cctv",
+      "area": "vision",
+      "focus": "건설 현장 CCTV 영상에서 작업자와 장비를 인식하고 작업 상황을 분석하는 기술을 연구했습니다.",
+      "status": "completed",
       "title": "지능형 CCTV-AI 기반 건설현장 영상분석 기술 개발",
       "period": "2021 ~ 2022, 2022 ~ 2024",
       "funding": "금호건설",
