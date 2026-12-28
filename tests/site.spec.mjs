@@ -254,7 +254,12 @@ for (const language of ['en', 'ko']) {
 for (const language of ['en','ko']) {
   test(language + ': graduate support, research links and bilingual discovery', async ({page}) => {
     await page.goto(pathFor(language,'join'));
-    await expect(page.locator('.funding-note')).toContainText(read(language,'admissions').funding);
+    await expect(page.locator('.funding-note')).toHaveCount(0);
+    const funding = read(language,'admissions').funding;
+    const faq = page.locator('.join-guide details').filter({hasText: funding});
+    await faq.locator('summary').click();
+    await expect(faq.locator('p')).toBeVisible();
+    await expect(faq.locator('p')).toContainText(funding);
     await page.goto(pathFor(language));
     await expect(page.locator('.area-link')).toHaveCount(4);
     await expect(page.locator('[data-study]').first()).toContainText('RAMASC');
