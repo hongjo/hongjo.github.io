@@ -186,7 +186,6 @@ function teaching(language) {
 function join(language) {
   const data = read(language, 'admissions');
   return pageHeading(language, 'join', data.subtitle, data.title) + `<section class="wrapper style1">
-    <div class="section-shell funding-note"><h2>${esc(data.funding_title)}</h2><p>${esc(data.funding)}</p></div>
     <div class="inner admissions">
       <div class="application-panel">
         <p class="eyebrow">GRADUATE APPLICATIONS</p>
@@ -244,7 +243,7 @@ export function allPages() {
     save('publications', w.publications, publicationPage(language));
     save('projects', w.projects, projects(language));
     save('teaching', w.teaching, teaching(language));
-    save('join', read(language, 'admissions').title, join(language), read(language, 'admissions').funding);
+    save('join', read(language, 'admissions').title, join(language), read(language, 'admissions').subtitle);
     areas.forEach((area,i) => pages.push({language,...areaPage(language,area,i)}));
     save('collaboration',ko?'국제공동연구':'International collaboration',collaboration(language));
     save('open-science',ko?'공개 연구 자료':'Open science',openScience(language));
