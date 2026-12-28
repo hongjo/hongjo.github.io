@@ -98,7 +98,9 @@ test('always visible author and topic filters combine with year, type, search an
   await page.getByRole('button', { name: '초기화', exact: true }).click();
   await page.locator('#pub-person').selectOption('siheonjoo');
   await page.locator('#pub-topic').selectOption('vision');
-  const vision = byAuthor.filter(record => /vision|image|crack|detection|segmentation|visual/i.test(record.title));
+  const vision = byAuthor.filter(record => record.topics ? record.topics.includes('vision') :
+    /vision|image|crack|detection|segmentation|visual|영상|분할|탐지/i.test(record.title));
+  await expect(page.locator('[data-publication]:visible').filter({ hasText: '수중 영상 품질 개선' })).toHaveCount(1);
   await expect(page.locator('[data-publication]:visible')).toHaveCount(vision.length);
   await page.getByRole('searchbox').fill('crack');
   await expect(page.locator('[data-publication]:visible')).toHaveCount(vision.filter(record => /crack/i.test(record.title)).length);
@@ -124,7 +126,9 @@ test('research topics share one desktop panel and dots track section navigation'
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto(pathFor('en') + '#selected-research');
   const studies = page.locator('[data-study]');
-  await expect(studies).toHaveCount(4);
+  const featured = JSON.parse(fs.readFileSync('data/research.json', 'utf8'));
+  await expect(studies).toHaveCount(featured.length);
+  await expect(studies.first()).toContainText('RAMASC');
   const boxes = await studies.evaluateAll(elements => elements.map(element => {
     const rect = element.getBoundingClientRect(); return { top: rect.top, bottom: rect.bottom };
   }));

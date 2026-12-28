@@ -76,8 +76,13 @@ function resources(language, study, showStory = true) {
 function peopleValues(language) {
   return `<section class="wrapper style1 people-values scroll-panel" id="people-we-seek"><div class="inner">${sectionHeader(esc(vision.peopleTitle), esc(vision.peopleMotto))}<div class="items style1 medium">${vision.values.map((value, index) => `<section><span class="section-number" aria-hidden="true">0${index + 1}</span><h3 lang="en">${esc(value.title)}</h3><p>${esc(value[language])}</p></section>`).join('')}</div></div></section>`;
 }
-function newsItems(language, items) {
-  return `<div class="news-list">${items.map(item => `<article data-news><time>${esc(item.date)}</time><div><h3>${esc(item.title)}</h3><div class="prose">${md(item.description)}</div>${item.href ? link(item.href, words(language).more) : ''}</div></article>`).join('')}</div>`;
+function newsItems(language, items, compact = false) {
+  return `<div class="news-list">${items.map(item => {
+    const title = compact && item.href ? link(item.href, item.title, 'news-title') : esc(item.title);
+    const heading = compact ? `<h4>${title}</h4>` : `<h2>${title}</h2>`;
+    const more = !compact && item.href ? link(item.href, words(language).more) : '';
+    return `<article data-news><time>${esc(item.date)}</time><div>${heading}<div class="prose">${md(item.description)}</div>${more}</div></article>`;
+  }).join('')}</div>`;
 }
 function blogIndex(language) {
   const ko = language === 'ko';
@@ -111,7 +116,7 @@ function home(language) {
   const values = `<div class="vision-values" id="people-we-seek"><div class="values-heading"><h3 lang="en">${esc(vision.peopleTitle)}</h3><p lang="en">${esc(vision.peopleMotto)}</p></div><div class="value-grid">${vision.values.map(value => `<article><h4 lang="en">${esc(value.title)}</h4><p>${esc(value[language])}</p></article>`).join('')}</div></div>`;
   const visionSection = `<section class="wrapper style1 vision-section home-vision scroll-panel" id="our-vision"><div class="inner">${sectionHeader('VISION &amp; APPROACH', '<span lang="en">Dream Big. Aim for the Best.<br><em>Build a Better World.</em></span>')}<div class="vision-overview"><div class="vision-copy"><p lang="en">${esc(vision.en)}</p><blockquote lang="ko">${esc(vision.ko)}</blockquote>${link(url(language, 'about'), w.about)}</div><div class="vision-photos">${photo(imagery.vision.src, imagery.vision[language], 'vision-thumb')}</div></div>${approach}${values}</div></section>`;
 
-  const news = `<div class="home-news" id="latest-news"><div class="stories-heading"><h3>${w.news}</h3>${link(url(language, 'news'), w.allNews)}</div>${newsItems(language, feed(language).slice(0, 3)).replace(/<h3>/g, '<h4>').replace(/<\/h3>/g, '</h4>')}</div>`;
+  const news = `<div class="home-news" id="latest-news"><div class="stories-heading"><h3>${w.news}</h3>${link(url(language, 'news'), w.allNews)}</div>${newsItems(language, feed(language).slice(0, 3), true)}</div>`;
   const groupPhoto = `<a class="community-photo" href="${url(language, 'members')}">${photo('img/album/20261113-ksarc/group.jpg', ko ? '2026 한국건설자동화·로보틱스학회 연구실 단체사진' : 'Lab group at KSARC 2026', 'wide-image')}<span>${w.members} <span aria-hidden="true">↗</span></span></a>`;
   const contact = `<div class="community-contact" id="contact"><div><p class="eyebrow" lang="en">CONTACT</p><h3 lang="en">Let’s connect ideas to infrastructure.</h3></div><div><p>${ko ? '공동연구 및 대학원 진학에 관한 문의는 김홍조 교수에게 연락해 주시기 바랍니다.' : 'For research collaboration and graduate research inquiries, contact Professor Hongjo Kim.'}</p><div class="contact-links">${link(url(language,'collaboration'),ko?'국제공동연구':'International collaboration')}<a class="contact-email" href="mailto:hongjo@yonsei.ac.kr">hongjo@yonsei.ac.kr <span aria-hidden="true">↗</span></a>${link(url(language, 'join'), w.join)}</div><address>${ko ? '연세대학교 건설환경공학과 · 서울특별시 서대문구 연세로 50 · 제1공학관 N504호' : 'Department of Civil &amp; Environmental Engineering · Yonsei University · Seoul, South Korea'}</address></div></div>`;
   const community = `<section class="wrapper style1 community-section scroll-panel" id="community"><div class="inner">${sectionHeader('LIFE AT THE LAB', '<span lang="en">A shared curiosity. A collective effort.</span>')}<div class="community-grid">${groupPhoto}${news}</div>${contact}</div></section>`;
@@ -232,7 +237,7 @@ export function allPages() {
     const save = (route, title, body, description = '') => pages.push({ language, route, title, body, description });
     save('', 'Smart Infrastructure Lab', home(language), ko ? '연세대학교 건설환경공학과 스마트인프라연구실. 컴퓨터 비전, 물리 기반 AI, 공학 에이전트로 건설 안전과 인프라 점검의 문제를 해결합니다.' : 'Smart Infrastructure Lab at Yonsei University. Computer vision, physics-informed AI, and engineering agents for construction safety and infrastructure inspection.');
     save('about', w.about, pageHeading(language, 'about') + `<div class="section-shell about-visual">${photo(imagery.about.src, imagery.about[language], 'about-image')}</div><section class="wrapper style1"><div class="inner prose about-body">${featureLinks(language)}${data.labIntro.paragraphs.map(md).join('')}</div></section>`);
-    save('news', w.news, pageHeading(language, 'news') + `<section class="wrapper style1"><div class="inner">${newsItems(language, feed(language)).replace(/<h3>/g, '<h2>').replace(/<\/h3>/g, '</h2>')}</div></section>`);
+    save('news', w.news, pageHeading(language, 'news') + `<section class="wrapper style1"><div class="inner">${newsItems(language, feed(language))}</div></section>`);
     const professor = read(language, 'members').professor;
     save('faculty', w.faculty, pageHeading(language, 'faculty') + `<section class="wrapper style1"><div class="inner faculty-layout"><aside>${photo(professor.photo, professor.name, 'faculty-photo')}<p class="eyebrow">LAB DIRECTOR</p><h2>${esc(professor.name)}</h2><a class="text-link" href="mailto:${esc(professor.email)}">${esc(professor.email)}</a></aside><div class="prose faculty-body">${md(professor.description).replace(/<h1>/g, '<h2>').replace(/<\/h1>/g, '</h2>')}</div></div></section>`);
     save('members', w.members, members(language));
