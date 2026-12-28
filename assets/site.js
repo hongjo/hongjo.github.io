@@ -26,6 +26,9 @@
     document.addEventListener('keydown', event => { if (event.key === 'Escape' && nav.classList.contains('is-open')) close(true); });
     document.addEventListener('click', event => { if (!event.target.closest('.site-header')) close(); });
     nav.addEventListener('click', event => { if (event.target.closest('a')) close(); });
+    document.addEventListener('focusin', event => {
+      if (nav.classList.contains('is-open') && !event.target.closest('.site-header')) close();
+    });
     matchMedia('(min-width: 1181px)').addEventListener('change', () => close());
   }
   const progress = document.querySelector('[data-scroll-nav]');
@@ -151,7 +154,14 @@
       if (language) { const target = new URL(language.href); target.search = suffix; language.href = target.href; }
     }
     readUrl(); update();
-    form.addEventListener('submit', event => event.preventDefault());
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      if (!matchMedia('(max-width: 900px), (pointer: coarse)').matches) return;
+      search.blur();
+      count.tabIndex = -1;
+      count.focus({ preventScroll: true });
+      count.scrollIntoView({ block: 'start' });
+    });
     search.addEventListener('input', () => update('replace'));
     year.addEventListener('change', () => update('push')); topic.addEventListener('change', () => update('push'));
     person.addEventListener('change', () => update('push'));

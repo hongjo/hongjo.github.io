@@ -23,8 +23,13 @@ export function optimizeHtml(html,map,basePath=''){return html.replace(/<img\b[^
  const src=tag.match(/\bsrc="([^"]+)"/)?.[1];if(!src)return tag;let key=decodeURI(src.startsWith('/')?src:'/'+src);if(basePath&&key.startsWith(basePath+'/'))key=key.slice(basePath.length);const m=map.get(key);if(!m)return tag;
  const portrait=/member\/|author-photo|faculty-photo/.test(src+tag),chosen=portrait?m.variants[0]:m.defaultImage;
  const eager=/loading="eager"/.test(tag);
- const wide=eager||/vision-image|wide-image|about-image/.test(tag);
+ // For lazy images let the browser pick the smallest variant for the actual card.
+ const fallback = portrait ? '(max-width: 600px) 46vw, 320px' :
+   /research-area-image|study-image/.test(tag) ? '(max-width: 600px) 100vw, (max-width: 1180px) 50vw, 310px' :
+   /wide-image|vision-thumb|area-illustration|exchange-photo|open-figure/.test(tag) ? '(max-width: 900px) 100vw, 620px' :
+   '(max-width: 900px) 100vw, 850px';
+ const sizes = eager ? '(max-width: 900px) 100vw, 48vw' : 'auto, ' + fallback;
  let result=tag.replace(/\bsrc="[^"]*"/,`src="${basePath+chosen.src}"`).replace(/\s(?:width|height|loading|decoding|srcset|sizes)="[^"]*"/g,'');
- result=result.replace(/>$/,` width="${chosen.width}" height="${chosen.height}" loading="${eager?'eager':'lazy'}" decoding="async" srcset="${m.variants.map(v=>basePath+v.src+' '+v.width+'w').join(', ')}" sizes="${wide?'100vw':portrait?'(max-width: 650px) 85vw, 320px':'(max-width: 650px) 100vw, (max-width: 1200px) 80vw, 850px'}" data-original="${src.startsWith('/')?src:'/'+src}">`);
+ result=result.replace(/>$/,` width="${chosen.width}" height="${chosen.height}" loading="${eager?'eager':'lazy'}" decoding="async" srcset="${m.variants.map(v=>basePath+v.src+' '+v.width+'w').join(', ')}" sizes="${sizes}" data-original="${src.startsWith('/')?src:'/'+src}">`);
  return result;
 });}
