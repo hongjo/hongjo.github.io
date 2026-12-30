@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "kicem-2026-paper-awards",
+      "title": "한국건설관리학회 2026 정기학술발표대회에서 연구실 논문 5편 우수논문상 수상",
+      "subtitle": "김다인·최기창·박두용·박현욱·임수현 학생이 제1저자로 참여한 논문 5편이 선정됐습니다.",
+      "date": "2026-11-05",
+      "category": "news",
+      "cover": null,
+      "md": "blog/ko/kicem-2026-paper-awards.md"
+    },
+    {
+      "slug": "ksce-2026-paper-award",
+      "title": "대한토목학회 KSCE 2026 CONVENTION 우수논문상 수상",
+      "subtitle": "최기창·강현준·정원영 학생과 김홍조 교수가 조적 작업 자동화를 위한 모방학습 정책을 비교했습니다.",
+      "date": "2026-10-23",
+      "category": "news",
+      "cover": null,
+      "md": "blog/ko/ksce-2026-paper-award.md"
+    },
+    {
       "slug": "research-writing-07-is-my-research-publishable",
       "title": "대학원생을 위한 연구와 논문 7: “이 정도면 논문이 될까요?”—출판 가능성을 판단하는 기준",
       "subtitle": "연구 질문과 학술적 기여를 바탕으로 출판 가능성을 판단하고, 동료 심사와 IF·사분위·백분위를 이해합니다.",

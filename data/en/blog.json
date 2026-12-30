@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "kicem-2026-paper-awards",
+      "title": "Five lab papers win Excellent Paper Awards at KICEM 2026",
+      "subtitle": "The five papers were led by Dain Kim, Gichang Choi, Duyong Park, Hyunwook Park and Soohyun Lim.",
+      "date": "2026-11-05",
+      "category": "news",
+      "cover": null,
+      "md": "blog/en/kicem-2026-paper-awards.md"
+    },
+    {
+      "slug": "ksce-2026-paper-award",
+      "title": "Masonry automation study wins an Excellent Paper Award at KSCE 2026",
+      "subtitle": "Gichang Choi, Hyunjoon Kang, Wonyoung Jung and Prof. Hongjo Kim compared imitation learning policies for masonry automation.",
+      "date": "2026-10-23",
+      "category": "news",
+      "cover": null,
+      "md": "blog/en/ksce-2026-paper-award.md"
+    },
+    {
       "slug": "research-writing-07-is-my-research-publishable",
       "title": "Research and Academic Writing for Graduate Students, Part 7: “Is My Research Publishable?”—How to Judge Readiness for Publication",
       "subtitle": "Assess readiness through research questions, contributions, and evidence, and understand peer review, Impact Factors, quartiles, and percentiles.",

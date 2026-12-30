@@ -28,7 +28,11 @@
           "name": "임수현",
           "role": "학석사통합과정",
           "photo": "img/member/student/임수현.jpg",
-          "interests": "안녕하세요? 저는 임수현입니다."
+          "interests": "안녕하세요? 저는 임수현입니다.",
+          "details": [
+            "## 수상",
+            "- **2026.11.05 한국건설관리학회 정기학술발표대회 우수논문상**  \n  국가건설기준 RAG에서 필수 근거 누락의 원인과 추가 검색 작업의 회복·손실·처리 시간"
+          ]
         }
       ],
       "members": [
@@ -44,7 +48,9 @@
           "photo": "img/member/student/최기창.jpg",
           "interests": "- 건설산업 Retrieval Augmented Generation (RAG) 적용. \n - AI 기술을 통한 제방 붕괴 조기 감지 알람 시스템",
           "details": [
-            "Homepage [https://choikichang.github.io](https://choikichang.github.io)"
+            "Homepage [https://choikichang.github.io](https://choikichang.github.io)",
+            "## 수상",
+            "- **2026.11.05 한국건설관리학회 정기학술발표대회 우수논문상**  \n  건설 작업 특화 저비용 4자유도 로봇 및 위치 보정을 위한 먹선 인식 방법\n- **2026.10.23 대한토목학회 KSCE 2026 CONVENTION 우수논문상**  \n  Physical AI를 활용한 조적 공종 자동화: 모방학습 정책의 벤치마크 실험"
           ]
         },
         {
@@ -60,6 +66,10 @@
           "interests": "연세대학교 건설환경공학",
           "additionalPublications": [
             "저널 논문 \n문재상, 박현욱, 김진영. (2023). Digital Twin에 기반한 프리캐스트 콘크리트 공장 최적화 연구. 대한건축학회논문집, 39(5), 173-180."
+          ],
+          "details": [
+            "## 수상",
+            "- **2026.11.05 한국건설관리학회 정기학술발표대회 우수논문상**  \n  제방 조기경보 시스템 구축을 위한 대리모델 기반 경보 판단 절차 연구"
           ]
         },
         {
@@ -78,20 +88,30 @@
           "photo": "img/member/student/박두용.jpg",
           "interests": "Computer Vision",
           "details": [
-            "안녕하세요. 저는 2025년 2학기 석박통합 과정으로 진학 예정인 박두용입니다."
+            "안녕하세요. 저는 2025년 2학기 석박통합 과정으로 진학 예정인 박두용입니다.",
+            "## 수상",
+            "- **2026.11.05 한국건설관리학회 정기학술발표대회 우수논문상**  \n  인프라 구조물 SfM-3DGS 재구성의 처리조건에 따른 시간과 품질 Pareto 분석"
           ]
         },
         {
           "name": "강다연",
           "role": "석사과정",
           "photo": "img/member/student/dayeon-kang.webp",
-          "interests": "연세대학교 건설환경공학과\n\n- AI 기반 하천 수위 및 유량 예측\n- 로보틱스에 관심"
+          "interests": "연세대학교 건설환경공학과\n\n- AI 기반 하천 수위 및 유량 예측\n- 로보틱스에 관심",
+          "details": [
+            "## 수상",
+            "- **2026.11.05 한국건설관리학회 정기학술발표대회 우수논문상**  \n  건설 작업 특화 저비용 4자유도 로봇 및 위치 보정을 위한 먹선 인식 방법"
+          ]
         },
         {
           "name": "김다인",
           "role": "석사과정 (산학연계)",
           "photo": "img/member/student/김다인.jpg",
-          "interests": "Department of Civil and Environmental Engineering, Yonsei University\n\nPost-Evaluation Center, Policy Research Department, Korea Institute of Civil Engineering and Building Technology (KICT)"
+          "interests": "Department of Civil and Environmental Engineering, Yonsei University\n\nPost-Evaluation Center, Policy Research Department, Korea Institute of Civil Engineering and Building Technology (KICT)",
+          "details": [
+            "## 수상",
+            "- **2026.11.05 한국건설관리학회 정기학술발표대회 우수논문상**  \n  멀티벡터 임베딩 압축에 따른 저장 효율과 검색 성능 분석 - 한국어 설계 문서 기반 OCR-free 시각 문서 검색 -\n- **2026.11.05 한국건설관리학회 정기학술발표대회 우수논문상**  \n  건설 작업 특화 저비용 4자유도 로봇 및 위치 보정을 위한 먹선 인식 방법"
+          ]
         },
         {
           "name": "손지원",
@@ -109,7 +129,11 @@
           "name": "강현준",
           "role": "석사과정",
           "photo": "img/member/student/강현준.jpg",
-          "interests": "연세대학교 건설환경공학과"
+          "interests": "연세대학교 건설환경공학과",
+          "details": [
+            "## 수상",
+            "- **2026.10.23 대한토목학회 KSCE 2026 CONVENTION 우수논문상**  \n  Physical AI를 활용한 조적 공종 자동화: 모방학습 정책의 벤치마크 실험"
+          ]
         }
       ]
     },
@@ -158,7 +182,11 @@
           "name": "정원영",
           "role": "학부연구생",
           "photo": "img/member/student/정원영.jpg",
-          "interests": "인턴 연구원 \n안녕하세요, 학부연구생 정원영입니다"
+          "interests": "인턴 연구원 \n안녕하세요, 학부연구생 정원영입니다",
+          "details": [
+            "## 수상",
+            "- **2026.10.23 대한토목학회 KSCE 2026 CONVENTION 우수논문상**  \n  Physical AI를 활용한 조적 공종 자동화: 모방학습 정책의 벤치마크 실험"
+          ]
         }
       ],
       "members": [

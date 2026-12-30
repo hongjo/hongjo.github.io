@@ -53,7 +53,11 @@
           "name": "Soohyun Lim",
           "role": "Integrated B.S./M.S. student",
           "photo": "img/member/student/임수현.jpg",
-          "interests": "Hello, I am Soohyun Lim."
+          "interests": "Hello, I am Soohyun Lim.",
+          "details": [
+            "## Awards",
+            "- **Nov 5, 2026 · KICEM Excellent Paper Award**  \n  Diagnosing Missing Evidence and the Recovery, Loss, and Latency of Additional Retrieval Steps in Korean Construction Standards RAG"
+          ]
         }
       ],
       "members": [
@@ -69,7 +73,9 @@
           "photo": "img/member/student/최기창.jpg",
           "interests": "- Retrieval-augmented generation (RAG) for construction. \n - AI-based early warning systems for levee failures",
           "details": [
-            "Homepage [https://choikichang.github.io](https://choikichang.github.io)"
+            "Homepage [https://choikichang.github.io](https://choikichang.github.io)",
+            "## Awards",
+            "- **Nov 5, 2026 · KICEM Excellent Paper Award**  \n  Design of a Low-Cost 4-DOF Construction Robot and Layout-Line Detection for Position Correction\n- **Oct 23, 2026 · KSCE Convention Excellent Paper Award**  \n  Automating Masonry with Physical AI: Benchmarking Imitation Learning Policies"
           ]
         },
         {
@@ -85,6 +91,10 @@
           "interests": "Civil and Environmental Engineering, Yonsei University",
           "additionalPublications": [
             "Journal articles \nMoon, Jaesang, Park, Hyunwook, and Kim, Jinyoung (2023). A Study on Precast Concrete Factory Optimization Based on a Digital Twin. Journal of the Architectural Institute of Korea, 39(5), 173–180."
+          ],
+          "details": [
+            "## Awards",
+            "- **Nov 5, 2026 · KICEM Excellent Paper Award**  \n  Surrogate Model-Based Warning Decision Framework for Embankment Early Warning"
           ]
         },
         {
@@ -103,20 +113,30 @@
           "photo": "img/member/student/박두용.jpg",
           "interests": "Computer Vision",
           "details": [
-            "Entered the integrated M.S./Ph.D. program in Fall 2025."
+            "Entered the integrated M.S./Ph.D. program in Fall 2025.",
+            "## Awards",
+            "- **Nov 5, 2026 · KICEM Excellent Paper Award**  \n  Time and Quality Pareto Analysis of SfM–3DGS Reconstruction under Different Processing Conditions for Infrastructure"
           ]
         },
         {
           "name": "DaYeon Kang",
           "role": "Master’s student",
           "photo": "img/member/student/dayeon-kang.webp",
-          "interests": "Department of Civil and Environmental Engineering, Yonsei University\n\n- AI-based river water level and streamflow forecasting\n- Interested in robotics"
+          "interests": "Department of Civil and Environmental Engineering, Yonsei University\n\n- AI-based river water level and streamflow forecasting\n- Interested in robotics",
+          "details": [
+            "## Awards",
+            "- **Nov 5, 2026 · KICEM Excellent Paper Award**  \n  Design of a Low-Cost 4-DOF Construction Robot and Layout-Line Detection for Position Correction"
+          ]
         },
         {
           "name": "Dain Kim",
           "role": "Master’s student · Industry partnership",
           "photo": "img/member/student/김다인.jpg",
-          "interests": "Department of Civil and Environmental Engineering, Yonsei University\n\nPost-Evaluation Center, Policy Research Department, Korea Institute of Civil Engineering and Building Technology (KICT)"
+          "interests": "Department of Civil and Environmental Engineering, Yonsei University\n\nPost-Evaluation Center, Policy Research Department, Korea Institute of Civil Engineering and Building Technology (KICT)",
+          "details": [
+            "## Awards",
+            "- **Nov 5, 2026 · KICEM Excellent Paper Award**  \n  Storage Efficiency and Retrieval Performance Analysis of Multivector Embedding with Compression: OCR-free Visual Document Retrieval for Korean Design Documents\n- **Nov 5, 2026 · KICEM Excellent Paper Award**  \n  Design of a Low-Cost 4-DOF Construction Robot and Layout-Line Detection for Position Correction"
+          ]
         },
         {
           "name": "Jiwon Son",
@@ -134,7 +154,11 @@
           "name": "Hyunjoon Kang",
           "role": "Master’s student",
           "photo": "img/member/student/강현준.jpg",
-          "interests": "Department of Civil and Environmental Engineering, Yonsei University"
+          "interests": "Department of Civil and Environmental Engineering, Yonsei University",
+          "details": [
+            "## Awards",
+            "- **Oct 23, 2026 · KSCE Convention Excellent Paper Award**  \n  Automating Masonry with Physical AI: Benchmarking Imitation Learning Policies"
+          ]
         }
       ]
     },
@@ -183,7 +207,11 @@
           "name": "Wonyoung Jung",
           "role": "Undergraduate researcher",
           "photo": "img/member/student/정원영.jpg",
-          "interests": "Undergraduate researcher"
+          "interests": "Undergraduate researcher",
+          "details": [
+            "## Awards",
+            "- **Oct 23, 2026 · KSCE Convention Excellent Paper Award**  \n  Automating Masonry with Physical AI: Benchmarking Imitation Learning Policies"
+          ]
         }
       ],
       "members": [
